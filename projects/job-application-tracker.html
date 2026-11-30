@@ -41,7 +41,7 @@
           <h1>Job Application Tracker</h1>
           <p>Organize applications, interview stages, follow-up actions, and outcomes in one focused workspace. Your entries are saved privately in this browser.</p>
           <div class="hero-cta">
-            <a class="btn primary" href="#tracker">Use the Tracker</a>
+            <a class="btn primary quick-add-link" href="#tracker">+ Add Application</a>
             <button class="btn export-hero" type="button">Export to CSV</button>
           </div>
         </article>
@@ -69,7 +69,6 @@
               <input id="applicationId" type="hidden" />
               <label>Company<input id="company" required maxlength="80" placeholder="Company name" /></label>
               <label>Role<input id="role" required maxlength="100" placeholder="IT Support Specialist" /></label>
-              <label>Location<input id="location" maxlength="80" placeholder="Stockholm, Sweden" /></label>
               <label>Status
                 <select id="status">
                   <option value="saved">Saved</option>
@@ -80,8 +79,12 @@
                 </select>
               </label>
               <label>Application date<input id="date" type="date" required /></label>
-              <label>Job link<input id="jobLink" type="url" maxlength="500" placeholder="https://" /></label>
-              <label>Next action<input id="nextAction" maxlength="120" placeholder="Follow up Friday" /></label>
+              <details class="optional-details">
+                <summary>More details</summary>
+                <label>Location<input id="location" maxlength="80" placeholder="Stockholm, Sweden" /></label>
+                <label>Job link<input id="jobLink" type="url" maxlength="500" placeholder="https://" /></label>
+                <label>Next action<input id="nextAction" maxlength="120" placeholder="Follow up Friday" /></label>
+              </details>
               <div class="form-actions">
                 <button class="btn primary" id="saveButton" type="submit">Add Application</button>
                 <button class="btn" id="cancelEdit" type="button" hidden>Cancel</button>
@@ -91,6 +94,7 @@
 
           <article class="panel">
             <div class="toolbar">
+              <button class="btn primary quick-add-btn" type="button">+ Add Application</button>
               <input id="searchInput" type="search" placeholder="Search company or role" aria-label="Search applications" />
               <select id="filterStatus" aria-label="Filter by status">
                 <option value="all">All statuses</option>

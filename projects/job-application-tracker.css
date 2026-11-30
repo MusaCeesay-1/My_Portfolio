@@ -124,6 +124,10 @@ td a { font-weight: 700; }
 .row-actions { display: flex; gap: 6px; }
 .icon-btn { border: 1px solid var(--line); background: var(--surface-soft); color: var(--text); border-radius: 7px; padding: 6px 8px; cursor: pointer; }
 .empty { text-align: center; color: var(--muted); padding: 34px 12px !important; }
+.optional-details { border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; background: var(--surface-soft); }
+.optional-details summary { cursor: pointer; color: var(--muted); font-size: 0.82rem; font-weight: 700; }
+.optional-details label { margin-top: 9px; }
+.quick-add-btn { white-space: nowrap; }
 
 @media (max-width: 900px) {
   .hero, .workspace { grid-template-columns: 1fr; }

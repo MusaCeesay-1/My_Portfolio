@@ -58,6 +58,7 @@
     formTitle.textContent = "Add Application";
     saveButton.textContent = "Add Application";
     cancelEdit.hidden = true;
+    document.querySelector(".optional-details").open = false;
   }
 
   function getVisibleApplications() {
@@ -122,6 +123,7 @@
     saveApplications();
     resetForm();
     render();
+    fields.company.focus();
   });
 
   table.addEventListener("click", event => {
@@ -194,6 +196,15 @@
     document.documentElement.setAttribute("data-theme", next);
     localStorage.setItem("portfolio-theme", next);
     syncThemeButton();
+  });
+
+  document.querySelectorAll(".quick-add-btn, .quick-add-link").forEach(button => {
+    button.addEventListener("click", () => {
+      setTimeout(() => {
+        document.querySelector(".workspace").scrollIntoView({ behavior: "smooth", block: "start" });
+        fields.company.focus();
+      }, 100);
+    });
   });
 
   resetForm();
