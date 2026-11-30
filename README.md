@@ -32,7 +32,8 @@ This site presents:
 |-- site.js
 |-- Professional Headshot.png
 |-- Resume/
-|   `-- Musa_The_Junior_Analyst.pdf
+|   `-- Resume/
+|       `-- Musa_Ceesay_CV.pdf
 |-- assets/
 |   |-- certifications/
 |   |-- education/
