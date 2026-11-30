@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Tracker | Musa Ceesay</title>
+    <meta name="description" content="An interactive job application tracker for organizing roles, interview stages, follow-ups, and outcomes." />
+    <script>
+      (() => {
+        try {
+          const storedTheme = localStorage.getItem("portfolio-theme");
+          if (storedTheme === "light" || storedTheme === "dark") document.documentElement.setAttribute("data-theme", storedTheme);
+        } catch (error) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="job-application-tracker.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="brand" href="../index.html" aria-label="Go to portfolio home">
+          <img class="brand-avatar" src="../Professional%20Headshot.png" alt="Musa Ceesay" />
+          <span class="brand-text">
+            <span class="brand-name">Musa Ceesay</span>
+            <span class="brand-role">IT Support &amp; Systems</span>
+          </span>
+        </a>
+        <div class="top-actions">
+          <nav class="top-links" aria-label="Project navigation">
+            <a href="../projects.html">Back to Projects</a>
+            <a href="#tracker">Tracker</a>
+            <a href="https://github.com/MusaCeesay-1" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </nav>
+          <button class="theme-toggle" type="button" aria-pressed="false">Dark Mode</button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <article class="hero-card hero-copy">
+          <span class="badge">Career Operations Tool</span>
+          <h1>Job Application Tracker</h1>
+          <p>Organize applications, interview stages, follow-up actions, and outcomes in one focused workspace. Your entries are saved privately in this browser.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#tracker">Use the Tracker</a>
+            <button class="btn export-hero" type="button">Export to CSV</button>
+          </div>
+        </article>
+        <article class="hero-card hero-visual">
+          <div>
+            <strong id="heroCount">0</strong>
+            <span>applications tracked</span>
+          </div>
+        </article>
+      </section>
+
+      <section id="tracker" class="section">
+        <h2>Application Dashboard</h2>
+        <div class="metrics" aria-label="Application metrics">
+          <article class="metric"><span>Total applications</span><strong id="totalMetric">0</strong></article>
+          <article class="metric"><span>Applied</span><strong id="appliedMetric">0</strong></article>
+          <article class="metric"><span>In interview</span><strong id="interviewMetric">0</strong></article>
+          <article class="metric"><span>Offers</span><strong id="offerMetric">0</strong></article>
+        </div>
+
+        <div class="workspace" style="margin-top:12px">
+          <aside class="panel">
+            <h2 id="formTitle">Add Application</h2>
+            <form id="applicationForm" class="application-form">
+              <input id="applicationId" type="hidden" />
+              <label>Company<input id="company" required maxlength="80" placeholder="Company name" /></label>
+              <label>Role<input id="role" required maxlength="100" placeholder="IT Support Specialist" /></label>
+              <label>Location<input id="location" maxlength="80" placeholder="Stockholm, Sweden" /></label>
+              <label>Status
+                <select id="status">
+                  <option value="saved">Saved</option>
+                  <option value="applied" selected>Applied</option>
+                  <option value="interview">Interview</option>
+                  <option value="offer">Offer</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </label>
+              <label>Application date<input id="date" type="date" required /></label>
+              <label>Job link<input id="jobLink" type="url" maxlength="500" placeholder="https://" /></label>
+              <label>Next action<input id="nextAction" maxlength="120" placeholder="Follow up Friday" /></label>
+              <div class="form-actions">
+                <button class="btn primary" id="saveButton" type="submit">Add Application</button>
+                <button class="btn" id="cancelEdit" type="button" hidden>Cancel</button>
+              </div>
+            </form>
+          </aside>
+
+          <article class="panel">
+            <div class="toolbar">
+              <input id="searchInput" type="search" placeholder="Search company or role" aria-label="Search applications" />
+              <select id="filterStatus" aria-label="Filter by status">
+                <option value="all">All statuses</option>
+                <option value="saved">Saved</option>
+                <option value="applied">Applied</option>
+                <option value="interview">Interview</option>
+                <option value="offer">Offer</option>
+                <option value="rejected">Rejected</option>
+              </select>
+              <div class="toolbar-actions">
+                <button class="btn export-btn" type="button">Export CSV</button>
+                <button class="btn danger clear-btn" type="button">Clear All</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Company</th><th>Role</th><th>Location</th><th>Status</th><th>Date</th><th>Next action</th><th aria-label="Actions"></th></tr>
+                </thead>
+                <tbody id="applicationsTable"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <article class="panel">
+          <h2>Project Summary</h2>
+          <p><strong>Problem:</strong> Job searches lose momentum when applications, interview stages, and follow-ups are spread across tabs and notes.</p>
+          <p><strong>Solution:</strong> A focused tracker that centralizes applications and provides clear pipeline metrics.</p>
+          <p><strong>Stack:</strong> Semantic HTML, responsive CSS, Vanilla JavaScript, and browser local storage.</p>
+        </article>
+      </section>
+    </main>
+    <script src="job-application-tracker.js"></script>
+  </body>
+</html>
