@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Telecom provisioning flow</title><desc id="desc">Request, validate, provision, and activate telecom service</desc>
+<rect width="1600" height="1000" fill="#edf5fc"/><rect x="70" y="90" width="1460" height="820" rx="32" fill="#fff" stroke="#cddfed" stroke-width="4"/>
+<text x="800" y="205" text-anchor="middle" fill="#123a60" font-family="Arial, sans-serif" font-size="58" font-weight="700">Telecom Service Provisioning</text>
+<text x="800" y="255" text-anchor="middle" fill="#5a748d" font-family="Arial, sans-serif" font-size="28">From customer request to activated service</text>
+<g stroke="#88aeca" stroke-width="5"><line x1="360" y1="500" x2="460" y2="500"/><line x1="650" y1="500" x2="750" y2="500"/><line x1="940" y1="500" x2="1040" y2="500"/></g>
+<g fill="#1f79c3"><polygon points="458,485 458,515 485,500"/><polygon points="748,485 748,515 775,500"/><polygon points="1038,485 1038,515 1065,500"/></g>
+<g fill="#f5f9ff" stroke="#b7cede" stroke-width="3"><rect x="120" y="390" width="240" height="220" rx="22"/><rect x="410" y="390" width="240" height="220" rx="22"/><rect x="700" y="390" width="240" height="220" rx="22"/><rect x="990" y="390" width="240" height="220" rx="22"/></g>
+<g fill="#1b4569" font-family="Arial, sans-serif" text-anchor="middle"><circle cx="240" cy="455" r="34" fill="#dceafa"/><circle cx="530" cy="455" r="34" fill="#dceafa"/><circle cx="820" cy="455" r="34" fill="#dceafa"/><circle cx="1110" cy="455" r="34" fill="#dceafa"/><text x="240" y="468" font-size="30" font-weight="700">1</text><text x="530" y="468" font-size="30" font-weight="700">2</text><text x="820" y="468" font-size="30" font-weight="700">3</text><text x="1110" y="468" font-size="30" font-weight="700">4</text>
+<text x="240" y="540" font-size="34" font-weight="700">Request</text><text x="530" y="540" font-size="34" font-weight="700">Validate</text><text x="820" y="540" font-size="34" font-weight="700">Provision</text><text x="1110" y="540" font-size="34" font-weight="700">Activate</text></g>
+</svg>

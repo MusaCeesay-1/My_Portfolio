@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Incident Response calculator result</title><desc id="desc">Selected inputs and a high severity result with response recommendations</desc>
+<rect width="1200" height="760" fill="#e9f3fb"/><rect x="38" y="32" width="1124" height="696" rx="20" fill="#fff" stroke="#cfe0f4" stroke-width="3"/>
+<text x="78" y="82" fill="#183f67" font-family="Arial, sans-serif" font-size="28" font-weight="700">Incident Response Priority Calculator</text>
+<rect x="78" y="112" width="475" height="510" rx="16" fill="#f8fbff" stroke="#d6e4f5"/>
+<text x="105" y="155" fill="#506888" font-family="Arial, sans-serif" font-size="20" font-weight="700">Selected inputs</text>
+<g font-family="Arial, sans-serif" font-size="18" fill="#304c69"><text x="105" y="205">Threat: Ransomware / Active Malware</text><text x="105" y="248">Asset: Revenue-impacting application</text><text x="105" y="291">Data: Sensitive personal data</text><text x="105" y="334">Scope: 20–50 affected systems</text><text x="105" y="377">Confidence: High</text></g>
+<rect x="105" y="520" width="360" height="64" rx="10" fill="#1f79c3"/><text x="285" y="558" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Calculate Priority</text>
+<rect x="580" y="112" width="540" height="510" rx="16" fill="#fff7f7" stroke="#efcaca"/><text x="610" y="155" fill="#506888" font-family="Arial, sans-serif" font-size="20" font-weight="700">Result</text>
+<rect x="610" y="185" width="480" height="115" rx="12" fill="#b82f3b"/><text x="850" y="230" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="20">SEVERITY</text><text x="850" y="275" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="700">CRITICAL · 96</text>
+<rect x="610" y="326" width="230" height="86" rx="10" fill="#fff" stroke="#e2c4c4"/><text x="725" y="360" text-anchor="middle" fill="#506888" font-family="Arial, sans-serif" font-size="16">Escalate</text><text x="725" y="393" text-anchor="middle" fill="#183f67" font-family="Arial, sans-serif" font-size="24" font-weight="700">Immediately</text>
+<rect x="860" y="326" width="230" height="86" rx="10" fill="#fff" stroke="#e2c4c4"/><text x="975" y="360" text-anchor="middle" fill="#506888" font-family="Arial, sans-serif" font-size="16">Response</text><text x="975" y="393" text-anchor="middle" fill="#183f67" font-family="Arial, sans-serif" font-size="24" font-weight="700">Isolate &amp; contain</text>
+<text x="610" y="475" fill="#506888" font-family="Arial, sans-serif" font-size="18">Recommended handoff:</text><text x="610" y="510" fill="#183f67" font-family="Arial, sans-serif" font-size="23" font-weight="700">Notify SOC lead and incident commander</text>
+</svg>
