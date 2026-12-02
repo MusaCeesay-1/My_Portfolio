@@ -19,6 +19,76 @@ const themeToggle = document.querySelector(".theme-toggle");
 const themeStorageKey = "portfolio-theme";
 let previousBodyOverflow = "";
 
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+
+const progressBar = document.createElement("div");
+progressBar.setAttribute("aria-hidden", "true");
+progressBar.style.cssText = "position:fixed;top:0;left:0;width:100%;height:3px;transform:scaleX(0);transform-origin:left;z-index:500;background:linear-gradient(90deg,#4a2b22,#c89a45,#31566b,#a85f3a);pointer-events:none;box-shadow:0 2px 10px rgba(200,154,69,.35)";
+document.body.prepend(progressBar);
+
+function updateCinematicScroll() {
+  const maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+  progressBar.style.transform = `scaleX(${Math.min(window.scrollY / maxScroll, 1)})`;
+  siteNav?.classList.toggle("is-scrolled", window.scrollY > 18);
+}
+
+function initializeScrollReveals() {
+  if (reducedMotion.matches) {
+    return;
+  }
+
+  const targets = document.querySelectorAll(".hero-copy, .hero-photo-wrap, .page-hero h1, .page-hero .subtitle, .page-hero .badge, .section h2, .section > .grid, .section > .about-layout, .proof-strip, .proof-item, .card, .about-pillar, .contact-showcase");
+
+  targets.forEach((target, index) => {
+    target.classList.add("scroll-reveal");
+    target.style.transitionDelay = `${Math.min(index % 4, 3) * 70}ms`;
+  });
+
+  if (!("IntersectionObserver" in window)) {
+    targets.forEach((target) => target.classList.add("is-visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -36px" });
+
+  targets.forEach((target) => observer.observe(target));
+}
+
+function initializeTailoredMotion() {
+  if (reducedMotion.matches || !finePointer.matches) {
+    return;
+  }
+
+  const portrait = document.querySelector(".hero-photo-wrap");
+  portrait?.addEventListener("pointermove", (event) => {
+    const rect = portrait.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width - 0.5;
+    const y = (event.clientY - rect.top) / rect.height - 0.5;
+    portrait.querySelector(".hero-photo")?.style.setProperty("transform", `translateY(-5px) rotateX(${-y * 3}deg) rotateY(${x * 4}deg) rotate(-1deg)`);
+  });
+  portrait?.addEventListener("pointerleave", () => {
+    portrait.querySelector(".hero-photo")?.style.removeProperty("transform");
+  });
+
+  document.querySelectorAll(".card, .proof-item, .about-pillar, .contact-item").forEach((target) => {
+    target.addEventListener("pointermove", (event) => {
+      const rect = target.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
+      target.style.transform = `perspective(900px) translateY(-7px) rotateX(${-y * 2.4}deg) rotateY(${x * 2.4}deg)`;
+    });
+    target.addEventListener("pointerleave", () => target.style.removeProperty("transform"));
+  });
+}
+
 if (yearNode) {
   yearNode.textContent = new Date().getFullYear();
 }
@@ -168,3 +238,7 @@ window.addEventListener("scroll", toggleBackToTop, { passive: true });
 window.addEventListener("touchmove", toggleBackToTop, { passive: true });
 window.addEventListener("wheel", toggleBackToTop, { passive: true });
 toggleBackToTop();
+initializeScrollReveals();
+initializeTailoredMotion();
+updateCinematicScroll();
+window.addEventListener("scroll", updateCinematicScroll, { passive: true });
