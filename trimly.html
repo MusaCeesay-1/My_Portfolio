@@ -6,7 +6,7 @@
     <title>Trimly | Musa Ceesay</title>
     <meta
       name="description"
-      content="Find a cut, see who did it, and book a time with the barber."
+      content="Explore haircuts by style and town, book a barber and manage appointments in Trimly Studio."
     />
     <meta name="robots" content="index,follow" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -72,8 +72,8 @@
         <div class="case-head">
           <a href="projects.html#websites">&larr; Websites</a>
           <h1>Trimly</h1>
-          <p class="subtitle">Find a cut, see who did it, and book a time with the barber.</p>
-          <div class="actions"><a href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer">Visit Trimly &nearr;</a></div>
+          <p class="subtitle">Explore haircuts by style and town, book a barber and manage appointments in Trimly Studio.</p>
+          <div class="actions"><a href="skills.html#backend">Technical skills &rarr;</a><a href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer">Visit Trimly &nearr;</a></div>
         </div>
         <a class="stage trimly" href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer" aria-label="Visit Trimly">
             <span class="laptop"><span><img src="assets/projects/trimly-scroll.jpg" width="1280" height="1550" loading="lazy" alt="Trimly desktop preview" /></span></span>
@@ -86,8 +86,11 @@
           <p>Someone looking for a taper in Bakau might start with a photo. A directory built around shop names asks them to know the answer before they start.</p>
           <h3>Design decisions</h3>
           <p>I made the haircut the starting point. Visitors can filter examples by style and town, save their favorites, and follow a cut to the barber who created it.</p>
-          <h3>Implementation</h3>
-          <p>I used React and TypeScript for the customer and studio views, with Supabase for accounts and booking data. Appointment times use local time in The Gambia.</p>
+          <h3 id="build">Accounts and booking data</h3>
+          <p>I built the customer and studio views in React and TypeScript. The app uses Supabase Auth for sign-in. PostgreSQL migrations define the booking tables and row-level security policies that control which records a customer or barber can access.</p>
+          <h3 id="tests">Testing and deployment</h3>
+          <p>A booking made in another time zone can fall on a different calendar day in The Gambia. I used Vitest to check that the app shows the correct date and time in Banjul, and Playwright to test mobile layouts with sample data.</p>
+          <p>My npm scripts run TypeScript checks, Prettier and Vite on Node.js. The public site runs on Cloudflare Pages.</p>
           <h3>What customers can do</h3>
           <p>Customers can move from a style to an appointment in one app. Trimly Studio gives barbers a separate view of their schedules.</p>
           <div class="actions"><a href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer">Visit Trimly &nearr;</a><a href="toilet-doctor.html">Next case study &middot; The Toilet Doctor &rarr;</a></div>

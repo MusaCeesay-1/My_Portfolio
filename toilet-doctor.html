@@ -6,7 +6,7 @@
     <title>The Toilet Doctor | Musa Ceesay</title>
     <meta
       name="description"
-      content="Turn a leaking tap or a broken fitting into a clear request for a local plumber."
+      content="Customers can ask for a quote on WhatsApp or request a visit online. Staff manage requests in a separate dashboard."
     />
     <meta name="robots" content="index,follow" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -72,8 +72,8 @@
         <div class="case-head">
           <a href="projects.html#websites">&larr; Websites</a>
           <h1>The Toilet Doctor</h1>
-          <p class="subtitle">Turn a leaking tap or a broken fitting into a clear request for a local plumber.</p>
-          <div class="actions"><a href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer">Visit The Toilet Doctor &nearr;</a></div>
+          <p class="subtitle">Customers can ask for a quote on WhatsApp or request a visit online. Staff manage requests in a separate dashboard.</p>
+          <div class="actions"><a href="skills.html#backend">Technical skills &rarr;</a><a href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer">Visit The Toilet Doctor &nearr;</a></div>
         </div>
         <a class="stage toilet-doctor" href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit The Toilet Doctor">
             <span class="laptop"><span><img src="assets/projects/toilet-doctor-scroll.jpg" width="1280" height="1550" loading="lazy" alt="The Toilet Doctor desktop preview" /></span></span>
@@ -84,12 +84,15 @@
           <h2>What does a plumber need to know before visiting a home?</h2>
           <h3>The challenge</h3>
           <p>A customer with a leak may have a photo and a preferred time, but no idea what to call the damaged part. A phone number alone leaves them to explain the job from scratch.</p>
-          <h3>Design decisions</h3>
+          <h3 id="flow">Design decisions</h3>
           <p>I organized the site around familiar problems and gave each service its own quote action. A customer can start with repairs, installation, or a more specific job such as borehole plumbing.</p>
-          <h3>Implementation</h3>
-          <p>I used HTML and CSS for the responsive service pages and JavaScript for the quote flow. Direct phone and email links give customers another way to reach the business.</p>
-          <h3>What customers can do</h3>
-          <p>The site prepares a WhatsApp message for the selected service. Customers can review it, attach a photo, and request a visit. The plumber confirms the time directly.</p>
+          <h3>Two ways to ask for help</h3>
+          <p>For a quote, JavaScript prepares a WhatsApp draft with the service and preferred timing. Customers can review the message and add a photo. To request a visit, they submit a separate online form. Only that form creates a booking request.</p>
+          <h3 id="build">How staff manage requests</h3>
+          <p>I added a React and TypeScript form to the responsive HTML and CSS site. It submits requests through the Supabase REST API. Staff sign in to a dashboard to review jobs, confirm agreed times and update each visit's status. They can enable browser notifications while the dashboard is open.</p>
+          <h3 id="tests">Testing and deployment</h3>
+          <p>I used Vitest to check that characters like &amp; and # survive the trip from the form to WhatsApp. Playwright tests simulate submissions and staff sign-in, so browser checks can run without creating customer bookings.</p>
+          <p>Vite bundles the booking form for the site. I configured DNS for the business domain and its www address.</p>
           <div class="actions"><a href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer">Visit The Toilet Doctor &nearr;</a><a href="trimly.html">Next case study &middot; Trimly &rarr;</a></div>
         </div>
       </article>

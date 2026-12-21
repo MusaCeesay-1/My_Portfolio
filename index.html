@@ -109,7 +109,7 @@
             <a class="btn primary" href="#work">Explore work <span aria-hidden="true">&darr;</span></a>
             <a class="btn" href="Resume/Resume/Musa_Ceesay_CV.pdf" target="_blank" rel="noopener noreferrer">View CV <span aria-hidden="true">&nearr;</span></a>
           </div>
-          <button type="button" class="launch" aria-haspopup="dialog" aria-controls="workspace" hidden>
+          <button type="button" class="launch" id="workspace-launch" aria-haspopup="dialog" aria-controls="workspace" hidden>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></svg>
             Explore my workspace
           </button>
@@ -157,8 +157,8 @@
           <div>
             <p class="badge">Barber discovery &amp; booking</p>
             <h3>Trimly</h3>
-            <p>Find a cut, see who did it, and book a time with the barber.</p>
-            <small>React, TypeScript, Supabase</small>
+            <p>Explore haircuts by style and town, book a barber and manage appointments in Trimly Studio.</p>
+            <small>React, TypeScript, Supabase, PostgreSQL, Vite</small>
             <div class="actions"><a class="btn primary" href="trimly.html" aria-label="Read the Trimly case study">Case study &rarr;</a><a href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer">Visit Trimly &nearr;</a></div>
           </div>
         </article>
@@ -170,8 +170,8 @@
           <div>
             <p class="badge">Plumbing services in Brusubi</p>
             <h3>The Toilet Doctor</h3>
-            <p>Turn a leaking tap or a broken fitting into a clear request for a local plumber.</p>
-            <small>HTML, CSS, JavaScript, WhatsApp</small>
+            <p>Customers can ask for a quote on WhatsApp or request a visit online. Staff manage requests in a separate dashboard.</p>
+            <small>React, TypeScript, Supabase, REST APIs, WhatsApp</small>
             <div class="actions"><a class="btn primary" href="toilet-doctor.html" aria-label="Read the The Toilet Doctor case study">Case study &rarr;</a><a href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer">Visit The Toilet Doctor &nearr;</a></div>
           </div>
         </article>
@@ -227,7 +227,12 @@
           </section>
           <section id="folder-1" hidden>
             <h2>Technical skills</h2>
-            <ul><li>Microsoft 365, Windows and Jira</li><li>Hardware and network diagnostics</li><li>HTML, CSS, JavaScript and React</li><li>SQL and process modeling</li></ul>
+            <ul>
+              <li><a href="skills.html#frontend">React &amp; TypeScript &rarr;</a></li>
+              <li><a href="skills.html#backend">Supabase, SQL &amp; REST APIs &rarr;</a></li>
+              <li><a href="skills.html#testing">Vitest &amp; Playwright &rarr;</a></li>
+              <li><a href="skills.html#support">IT support &amp; troubleshooting &rarr;</a></li>
+            </ul>
             <a class="btn primary" href="skills.html">All skills &rarr;</a>
           </section>
           <section id="folder-2" hidden>
