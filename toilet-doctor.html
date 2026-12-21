@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Toilet Doctor | Musa Ceesay</title>
+    <meta
+      name="description"
+      content="Turn a leaking tap or a broken fitting into a clear request for a local plumber."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://musaceesay-1.github.io/My_Portfolio/toilet-doctor.html" />
+    <link rel="icon" href="assets/og-image.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f8f6f1" />
+
+    <script>
+      (() => {
+        try {
+          const storedTheme = localStorage.getItem("portfolio-theme");
+          if (storedTheme === "light" || storedTheme === "dark") {
+            document.documentElement.setAttribute("data-theme", storedTheme);
+            return;
+          }
+          if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+        } catch (error) {
+          // Ignore storage access issues and fall back to default theme.
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="projects">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="container">
+      <nav class="nav">
+        <a class="logo" href="index.html">Musa Ceesay<span>.</span></a>
+        <div class="links" id="site-menu">
+          <a href="index.html" data-page="home">Home</a>
+          <a href="projects.html" data-page="projects" aria-current="location">Projects</a>
+          <a href="experience.html" data-page="experience">Experience</a>
+          <a href="skills.html" data-page="skills">Skills</a>
+          <a href="credentials.html" data-page="credentials">Credentials</a>
+        </div>
+        <div class="nav-actions">
+          <a class="contact-link" href="contact.html">Contact <span aria-hidden="true">&nearr;</span></a>
+          <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+              <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></g>
+            </svg>
+          </button>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="container">
+      <article class="case-study">
+        <div class="case-head">
+          <a href="projects.html#websites">&larr; Websites</a>
+          <h1>The Toilet Doctor</h1>
+          <p class="subtitle">Turn a leaking tap or a broken fitting into a clear request for a local plumber.</p>
+          <div class="actions"><a href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer">Visit The Toilet Doctor &nearr;</a></div>
+        </div>
+        <a class="stage toilet-doctor" href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit The Toilet Doctor">
+            <span class="laptop"><span><img src="assets/projects/toilet-doctor-scroll.jpg" width="1280" height="1550" loading="lazy" alt="The Toilet Doctor desktop preview" /></span></span>
+            <span class="phone"><img src="assets/projects/toilet-doctor-phone.jpg" width="390" height="844" loading="lazy" alt="" /></span>
+          </a>
+        <p class="case-note">A visit request stays open until the customer and plumber agree on a time.</p>
+        <div class="case-body">
+          <h2>What does a plumber need to know before visiting a home?</h2>
+          <h3>The challenge</h3>
+          <p>A customer with a leak may have a photo and a preferred time, but no idea what to call the damaged part. A phone number alone leaves them to explain the job from scratch.</p>
+          <h3>Design decisions</h3>
+          <p>I organized the site around familiar problems and gave each service its own quote action. A customer can start with repairs, installation, or a more specific job such as borehole plumbing.</p>
+          <h3>Implementation</h3>
+          <p>I used HTML and CSS for the responsive service pages and JavaScript for the quote flow. Direct phone and email links give customers another way to reach the business.</p>
+          <h3>What customers can do</h3>
+          <p>The site prepares a WhatsApp message for the selected service. Customers can review it, attach a photo, and request a visit. The plumber confirms the time directly.</p>
+          <div class="actions"><a href="https://toiletdoctorgambia.com/" target="_blank" rel="noopener noreferrer">Visit The Toilet Doctor &nearr;</a><a href="trimly.html">Next case study &middot; Trimly &rarr;</a></div>
+        </div>
+      </article>
+
+      <footer class="footer">
+        <a href="mailto:musaceesayofficial@gmail.com">musaceesayofficial@gmail.com</a>
+        <p>&copy; <span id="year"></span> Musa Ceesay. All rights reserved.</p>
+      </footer>
+    </main>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">Top</button>
+    <script src="site.js"></script>
+  </body>
+</html>

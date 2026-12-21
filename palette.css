@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f6f1;
+  --card: #fffefa;
+  --ink: #271f1a;
+  --muted: #605952;
+  --line: #dcd5ca;
+  --rust: #a34121;
+  --label: #f4ede4;
+  --serif: Georgia, "Times New Roman", serif;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #191715;
+  --card: #24211e;
+  --ink: #fff6ea;
+  --muted: #ccc2b6;
+  --line: #484039;
+  --rust: #ffac83;
+  --label: #342b24;
+}

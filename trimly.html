@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trimly | Musa Ceesay</title>
+    <meta
+      name="description"
+      content="Find a cut, see who did it, and book a time with the barber."
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://musaceesay-1.github.io/My_Portfolio/trimly.html" />
+    <link rel="icon" href="assets/og-image.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f8f6f1" />
+
+    <script>
+      (() => {
+        try {
+          const storedTheme = localStorage.getItem("portfolio-theme");
+          if (storedTheme === "light" || storedTheme === "dark") {
+            document.documentElement.setAttribute("data-theme", storedTheme);
+            return;
+          }
+          if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+        } catch (error) {
+          // Ignore storage access issues and fall back to default theme.
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="projects">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="container">
+      <nav class="nav">
+        <a class="logo" href="index.html">Musa Ceesay<span>.</span></a>
+        <div class="links" id="site-menu">
+          <a href="index.html" data-page="home">Home</a>
+          <a href="projects.html" data-page="projects" aria-current="location">Projects</a>
+          <a href="experience.html" data-page="experience">Experience</a>
+          <a href="skills.html" data-page="skills">Skills</a>
+          <a href="credentials.html" data-page="credentials">Credentials</a>
+        </div>
+        <div class="nav-actions">
+          <a class="contact-link" href="contact.html">Contact <span aria-hidden="true">&nearr;</span></a>
+          <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+              <path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+              <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></g>
+            </svg>
+          </button>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-menu"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="container">
+      <article class="case-study">
+        <div class="case-head">
+          <a href="projects.html#websites">&larr; Websites</a>
+          <h1>Trimly</h1>
+          <p class="subtitle">Find a cut, see who did it, and book a time with the barber.</p>
+          <div class="actions"><a href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer">Visit Trimly &nearr;</a></div>
+        </div>
+        <a class="stage trimly" href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer" aria-label="Visit Trimly">
+            <span class="laptop"><span><img src="assets/projects/trimly-scroll.jpg" width="1280" height="1550" loading="lazy" alt="Trimly desktop preview" /></span></span>
+            <span class="phone"><img src="assets/projects/trimly-phone.jpg" width="390" height="844" loading="lazy" alt="" /></span>
+          </a>
+        <p class="case-note">Screenshots show the demo with fictional listings.</p>
+        <div class="case-body">
+          <h2>How do you book a haircut when you know the style but not the barber?</h2>
+          <h3>The challenge</h3>
+          <p>Someone looking for a taper in Bakau might start with a photo. A directory built around shop names asks them to know the answer before they start.</p>
+          <h3>Design decisions</h3>
+          <p>I made the haircut the starting point. Visitors can filter examples by style and town, save their favorites, and follow a cut to the barber who created it.</p>
+          <h3>Implementation</h3>
+          <p>I used React and TypeScript for the customer and studio views, with Supabase for accounts and booking data. Appointment times use local time in The Gambia.</p>
+          <h3>What customers can do</h3>
+          <p>Customers can move from a style to an appointment in one app. Trimly Studio gives barbers a separate view of their schedules.</p>
+          <div class="actions"><a href="https://trimly-gambia.pages.dev/" target="_blank" rel="noopener noreferrer">Visit Trimly &nearr;</a><a href="toilet-doctor.html">Next case study &middot; The Toilet Doctor &rarr;</a></div>
+        </div>
+      </article>
+
+      <footer class="footer">
+        <a href="mailto:musaceesayofficial@gmail.com">musaceesayofficial@gmail.com</a>
+        <p>&copy; <span id="year"></span> Musa Ceesay. All rights reserved.</p>
+      </footer>
+    </main>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">Top</button>
+    <script src="site.js"></script>
+  </body>
+</html>
