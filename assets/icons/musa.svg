@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Musa Ceesay</title>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#211b19" stroke="#dc966d" stroke-width="2"/>
+  <path fill="#fff7eb" d="M7 14h14l10 23 10-23h13v4h-5v21h-8V25L30 51h-3L15 25v21h5v4H7v-4h4V18H7Z"/>
+  <circle cx="48" cy="47" r="6" fill="#ff995e"/>
+</svg>
