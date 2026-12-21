@@ -71,7 +71,7 @@ Then visit `http://localhost:8000`.
 
 ## Contact
 
-- Email: `musaceesayofficial@gmail.com`
+- Email: `hello@musaceesay.com`
 - LinkedIn: `https://www.linkedin.com/in/musa-ceesay-65a6b0238`
 - GitHub: `https://github.com/MusaCeesay-1`
 
