@@ -31,7 +31,8 @@ for (const file of publicFiles.filter(name => name.endsWith('.html'))) {
   const html = readFileSync(join(out,file), 'utf8');
   for (const [,url] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(?:[a-z]+:|#|\/\/)/i.test(url)) continue;
-    const relative = decodeURIComponent(new URL(url, 'https://local.test/' + file).pathname.slice(1));
+    let relative = decodeURIComponent(new URL(url, 'https://local.test/' + file).pathname.slice(1));
+    if (relative === '' || relative.endsWith('/')) relative += 'index.html';
     if (!publicFiles.includes(relative)) throw new Error(file + ' links to missing ' + relative);
   }
 }
